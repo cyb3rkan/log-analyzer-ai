@@ -61,7 +61,7 @@ Dashboard varsayılan olarak yalnızca `127.0.0.1`'de dinler. Kimlik doğrulamas
 
 ```bash
 # Sunucuda başlat
-python log_analyzer.py dashboard --port 8080
+python log_analyzer.py dashboard --host 0.0.0.0 --port 8080
 
 # Başka bilgisayardan aç
 http://SUNUCU_IP:8080
