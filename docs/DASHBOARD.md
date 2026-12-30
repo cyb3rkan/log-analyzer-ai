@@ -22,7 +22,7 @@ Tarayıcıda aç: `http://localhost:8080`
 | Parametre | Kısa | Varsayılan | Açıklama |
 |---|---|---|---|
 | `--port` | `-p` | `8080` | Dashboard portu |
-| `--host` | `-h` | `0.0.0.0` | Dinlenecek adres |
+| `--host` | `-h` | `127.0.0.1` | Dinlenecek adres |
 | `--file` | `-f` | — | Başlatırken analiz edilecek dosya |
 | `--format` | `-F` | `nginx` | Log formatı |
 
@@ -57,7 +57,7 @@ curl http://localhost:8080/api/threats
 
 ## Uzaktan Erişim
 
-Dashboard varsayılan olarak `0.0.0.0`'da dinler — aynı ağdaki tüm cihazlardan erişilebilir:
+Dashboard varsayılan olarak yalnızca `127.0.0.1`'de dinler. Kimlik doğrulaması olmadığı için ağa açmak isterseniz (`--host 0.0.0.0`) yalnızca güvendiğiniz bir ağda yapın:
 
 ```bash
 # Sunucuda başlat
